@@ -16,13 +16,11 @@ function attachProjectCommunityDropdown() {
     return;
   }
 
-  var homepage = document.querySelector('[data-md-component="logo"]');
-  var siteRoot = homepage ? homepage.href : window.location.origin + "/";
-  var links = [
-    ["Pulsing", "https://deeplink-org.github.io/Pulsing/"],
-    ["Persisting", "https://deeplink-org.github.io/Persisting/zh/"],
-    ["Probing", "https://deeplink-org.github.io/probing/"],
-  ];
+  // Reuse the organization repository links rendered from mkdocs.yml.
+  var links = document.querySelectorAll(
+    '.md-nav--primary a.md-nav__link[href^="https://github.com/DeepLinkNext/"]'
+  );
+  if (!links.length) return;
 
   projectItem.classList.add("md-tabs__item--project-community");
   projectLink.setAttribute("aria-haspopup", "true");
@@ -39,18 +37,12 @@ function attachProjectCommunityDropdown() {
 
   menu.textContent = "";
 
-  links.forEach(function(item) {
-    var label = item[0];
-    var href = new URL(item[1], siteRoot).href;
+  links.forEach(function(link) {
     var anchor = document.createElement("a");
     anchor.className = "dl-tabs-dropdown__item";
-    anchor.href = href;
+    anchor.href = link.href;
     anchor.role = "menuitem";
-    anchor.textContent = label;
-
-    if (window.location.pathname === new URL(href).pathname) {
-      anchor.classList.add("dl-tabs-dropdown__item--active");
-    }
+    anchor.textContent = link.textContent.trim();
 
     menu.appendChild(anchor);
   });
