@@ -660,6 +660,32 @@ form[data-md-component="palette"].md-header__option {
     white-space: nowrap;
 }
 
+:is(.md-nav__link, .dl-tabs-dropdown__item)[href="https://github.com/DeepLinkNext/Pulsing"] {
+    --project-icon: url("../assets/lan-connect.svg");
+}
+
+:is(.md-nav__link, .dl-tabs-dropdown__item)[href="https://github.com/DeepLinkNext/pVisor"] {
+    --project-icon: url("../assets/shield-outline.svg");
+}
+
+:is(.md-nav__link, .dl-tabs-dropdown__item):is(
+    [href="https://github.com/DeepLinkNext/Pulsing"],
+    [href="https://github.com/DeepLinkNext/pVisor"]
+)::before {
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    flex: none;
+    vertical-align: -0.12em;
+    background-color: currentColor;
+    mask: var(--project-icon) center / contain no-repeat;
+}
+
+.dl-tabs-dropdown__item::before {
+    margin-inline-end: 0.4em;
+}
+
 .dl-tabs-dropdown__item:hover,
 .dl-tabs-dropdown__item:focus-visible,
 .dl-tabs-dropdown__item--active {

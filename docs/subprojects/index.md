@@ -46,7 +46,7 @@ icon: material/package-variant-closed
 
 <div class="grid cards" markdown>
 
-- :material-zigbee:{ .lg .middle } __Pulsing · 分布式 Actor 运行时__
+- :material-lan-connect:{ .lg .middle } __Pulsing · 分布式 Actor 运行时__
 
     ---
 
