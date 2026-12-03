@@ -30,7 +30,7 @@ DeepLink Next 的软件系统围绕训推任务和 Agent Runtime 展开：上层
 
 - :material-server-network:{ .lg .middle } __Pulsing__
 
-    提供 Agent 的分布式执行运行时，承接环境、服务和任务实例的调度。
+    通过命名 Actor、远程调用和流式消息组织分布式任务。[Pulsing 示例](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md)
 
 - :material-database-outline:{ .lg .middle } __Persisting__
 
@@ -39,5 +39,9 @@ DeepLink Next 的软件系统围绕训推任务和 Agent Runtime 展开：上层
 - :material-stethoscope:{ .lg .middle } __Probing__
 
     提供训推诊断和执行过程监控，让任务行为可以被追踪、分析和治理。
+
+- :material-shield-outline:{ .lg .middle } __pVisor__
+
+    为 Agent 提供隔离执行环境，支持暂存工作目录的修改、查看差异和选择性应用文件。[pVisor 使用示例](https://github.com/DeepLinkNext/pVisor/blob/main/README.zh-CN.md)
 
 </div>

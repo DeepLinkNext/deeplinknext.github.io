@@ -24,7 +24,7 @@ icon: material/sitemap-outline
 
 - :material-server-network:{ .lg .middle } __Agent Runtime 层__
 
-    由 Pulsing、Persisting、Probing 与沙箱能力组成，提供执行、状态、观测和隔离能力。
+    由 Pulsing、Persisting、Probing 与 pVisor 组成，提供执行、状态、观测和隔离能力。
 
 - :material-sitemap-outline:{ .lg .middle } __算力架构层__
 
@@ -32,7 +32,7 @@ icon: material/sitemap-outline
 
 </div>
 
-## 两条主线
+## 软硬件主线与协同方式
 
 <div class="grid cards" markdown>
 
@@ -44,7 +44,7 @@ icon: material/sitemap-outline
 
     DeepLink.Across 面向跨域互联能力建设，DeepLink.Fabric 面向下一代算力架构底座。二者共同回答“算力如何被组织起来”。
 
-- :material-handshake-outline:{ .lg .middle } __协同主线：端到端闭环__
+- :material-handshake-outline:{ .lg .middle } __系统协同：端到端闭环__
 
     训推框架、Agent Runtime 与内部平台协同，实现任务从提交、执行、状态管理到诊断观测的闭环。
 

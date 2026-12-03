@@ -151,7 +151,7 @@
 
     <g transform="translate(58, 70)">
       <rect class="infer" width="240" height="32" rx="10"/>
-      <text class="label" x="120" y="21" text-anchor="middle">分布式振荡 Pulsing</text>
+      <text class="label" x="120" y="21" text-anchor="middle">分布式 Actor Pulsing</text>
     </g>
     <g transform="translate(338, 70)">
       <rect class="infer" width="240" height="32" rx="10"/>
@@ -163,7 +163,7 @@
     </g>
     <g transform="translate(898, 70)">
       <rect class="train" width="240" height="32" rx="10"/>
-      <text class="label" x="120" y="21" text-anchor="middle">分布式沙箱系统</text>
+      <text class="label" x="120" y="21" text-anchor="middle">执行沙箱 pVisor</text>
     </g>
   </g>
 
