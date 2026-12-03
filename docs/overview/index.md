@@ -42,7 +42,7 @@ Agent Infra 不是普通推理服务的延伸，而是面向长期任务执行�
 - Pulsing — 分布式执行
 - Persisting — 状态存储与传输
 - Probing — 训推诊断与过程监控
-- 分布式沙箱系统
+- [pVisor 智能体沙箱](https://github.com/DeepLinkNext/pVisor)
 
 ---
 

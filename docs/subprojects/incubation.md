@@ -15,7 +15,7 @@ DeepLink Next 是一个开放的算力基础设施项目，欢迎与 AI4S 相关
 | 方向 | 说明 | 示例 |
 |------|------|------|
 | 训推框架 | 训练框架、推理引擎、模型服务化、后训练系统 | DLTrain / DLRL / DLEnv / DLEngine |
-| 智能体运行时 | Agent 框架、分布式通信、状态持久化、可观测性、安全沙箱 | Pulsing / Persisting / Probing / 分布式沙箱 |
+| 智能体运行时 | Agent 框架、分布式通信、状态持久化、可观测性、安全沙箱 | [Pulsing](https://github.com/DeepLinkNext/Pulsing) / Persisting / Probing / [pVisor](https://github.com/DeepLinkNext/pVisor) |
 | 超智融合计算 | 科学算子库、PDE 求解器、分子动力学、科学数据压缩、混合精度、工作流 | 科学算子 / 数据压缩 / 混合精度 / 工作流 |
 | 下一代算力架构 | 跨域通信、拓扑优化、超节点参考设计、硬件与芯片工具链 | DeepLink.Across / DeepLink.Fabric / SuperPod 白皮书 |
 
@@ -63,16 +63,14 @@ DeepLink Next 是一个开放的算力基础设施项目，欢迎与 AI4S 相关
 
 ## 组织维护的项目
 
-[项目概览](index.md)列出了 DLTrain、DLRL、DLEnv 和 DLEngine 的代码仓库与使用文档。
+[项目概览](index.md)列出了 DLTrain、DLRL、DLEnv、DLEngine、Pulsing 和 pVisor 的代码仓库与使用文档。
 
 ## 生态项目与技术规划
 
 | 项目 | 方向 | 等级 | 状态 |
 |------|------|:---:|:---:|
-| [Pulsing](https://deeplink-org.github.io/Pulsing/) | 智能体运行时 | :material-tree-outline: 毕业 | 已上线 |
 | [Persisting](https://deeplink-org.github.io/Persisting/zh/) | 智能体运行时 | :material-sprout-outline: 孵化 | 已上线 |
 | [Probing](https://deeplink-org.github.io/probing/) | 可观测性 | :material-sprout-outline: 孵化 | 已上线 |
-| 分布式沙箱 | 智能体运行时 | :material-seed-outline: 沙箱 | 规划中 |
 | SuperPod 白皮书 | 技术标准 | :material-tree-outline: 毕业 | v1.0 已发布 |
 
 ---

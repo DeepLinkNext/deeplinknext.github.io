@@ -4,8 +4,6 @@ icon: material/zigbee
 
 # Pulsing
 
-Pulsing 提供 Agent 的分布式执行运行时，负责承接环境、服务和任务实例的调度。
+分布式 Actor 运行时。用 Python 创建计数器 Actor，调用方法并读取返回值。
 
-它位于 Agent Runtime 的执行平面，让长期运行的智能体任务可以被统一组织、调度和管理。
-
-[:material-github: 进入 Pulsing 项目站点](https://deeplink-org.github.io/Pulsing/){ .md-button }
+[Actor 示例](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md) · [代码仓库](https://github.com/DeepLinkNext/Pulsing)

@@ -142,10 +142,10 @@ nav:
           - 后训练环境 DLEnv: https://github.com/DeepLinkNext/DLEnv
           - 推理服务 DLEngine: https://github.com/DeepLinkNext/DLEngine
       - 智能体运行时:
-          - Pulsing: subprojects/pulsing.md
+          - Pulsing: https://github.com/DeepLinkNext/Pulsing
           - Persisting: subprojects/persisting.md
           - Probing: subprojects/probing.md
-          - 分布式沙箱: subprojects/sandbox.md
+          - pVisor: https://github.com/DeepLinkNext/pVisor
       - 超智融合计算:
           - 科学算子: subprojects/science-operators.md
           - 数据压缩: subprojects/science-compression.md

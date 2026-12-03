@@ -20,7 +20,7 @@ DeepLink Next 是围绕国产异构算力、AI4S 和 Agent Runtime 建设的开�
 
     面向 Agent 的分布式执行、状态持久化、运行时诊断与安全沙箱，让长期任务可以规模化运行。
 
-    **项目**：Pulsing / Persisting / Probing / 分布式沙箱
+    **项目**：[Pulsing](https://github.com/DeepLinkNext/Pulsing) / Persisting / Probing / [pVisor](https://github.com/DeepLinkNext/pVisor)
 
 - :material-atom:{ .lg .middle } __超智融合计算__
 

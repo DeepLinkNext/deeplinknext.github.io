@@ -42,6 +42,28 @@ icon: material/package-variant-closed
 
 </div>
 
+## 智能体运行时
+
+<div class="grid cards" markdown>
+
+- :material-zigbee:{ .lg .middle } __Pulsing · 分布式 Actor 运行时__
+
+    ---
+
+    用 Python 创建计数器 Actor，调用方法并读取返回值。
+
+    [代码仓库](https://github.com/DeepLinkNext/Pulsing) · [Actor 示例](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md)
+
+- :material-shield-outline:{ .lg .middle } __pVisor · Agent 容器运行时__
+
+    ---
+
+    暂存 Agent 对工作目录的修改，查看差异并选择要保留的文件。
+
+    [代码仓库](https://github.com/DeepLinkNext/pVisor) · [暂存修改示例](https://github.com/DeepLinkNext/pVisor/blob/main/README.zh-CN.md)
+
+</div>
+
 ## 生态项目与技术规划
 
 下列条目按技术方向整理。外部项目链接指向各自的维护站点，规划条目的进展见[路线图](../overview/roadmap.md)。
@@ -49,14 +71,6 @@ icon: material/package-variant-closed
 ### 智能体运行时
 
 <div class="grid cards" markdown>
-
-- :material-zigbee:{ .lg .middle } __Pulsing__
-
-    ---
-
-    Agent 分布式执行运行时，负责承接环境、服务和任务实例的调度。
-
-    [:material-github: 项目站点](https://deeplink-org.github.io/Pulsing/)
 
 - :material-database-outline:{ .lg .middle } __Persisting__
 
@@ -73,14 +87,6 @@ icon: material/package-variant-closed
     训推诊断与执行过程监控能力，让任务行为可以被追踪和分析。
 
     [:material-github: 项目站点](https://deeplink-org.github.io/probing/)
-
-- :material-shield-outline:{ .lg .middle } __分布式沙箱__
-
-    ---
-
-    Agent 安全执行与隔离环境。为不可信代码提供受限执行边界。
-
-    :material-clock-outline: 规划中
 
 </div>
 
