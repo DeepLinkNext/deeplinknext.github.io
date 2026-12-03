@@ -13,7 +13,7 @@ DeepLink Next 欢迎各种形式的贡献。
 1. Fork 仓库
 2. 创建特性分支：`git checkout -b feat/my-feature`
 3. 编写代码并添加测试
-4. 确保 `make test` 全部通过
+4. 修改文档后，运行 `zensical build --clean` 检查构建
 5. 提交 PR 并填写 PR 模板
 
 ### :material-file-document: 文档贡献
@@ -41,14 +41,16 @@ DeepLink Next 欢迎各种形式的贡献。
 }
 ```
 
-## 开发环境
+## 本地构建文档
 
 ```bash
-git clone https://github.com/deeplink-org/deeplink-next
-cd deeplink-next
-make deps
-make build
-make test
+git clone https://github.com/DeepLinkNext/deeplinknext.github.io.git
+cd deeplinknext.github.io
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-docs.txt
+zensical build --clean
+zensical serve
 ```
 
 ## 提交规范
