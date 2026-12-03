@@ -4,47 +4,49 @@ icon: material/package-variant-closed
 
 # 开源子项目
 
-DeepLink Next 由多个独立的开源子项目构成，按能力边界分为 **训推框架**、**智能体运行时**、**超智融合计算** 和 **下一代算力架构** 四个板块。
-
-## 训推框架
+## 训练、后训练与推理
 
 <div class="grid cards" markdown>
 
-- :material-flash:{ .lg .middle } __AllSpark__
+- :material-flash:{ .lg .middle } __DLTrain · 分布式训练__
 
     ---
 
-    大规模预训练框架。拓扑感知模型分片、跨域异构芯片统一训练入口、弹性容错恢复。与 NexRL 共享模型格式。
+    在配有 CANN 的昇腾 Linux ARM64 环境加载 Intern-S2-Preview 35B 权重，运行示例并核对优化器是否实际更新参数。
 
-    :material-clock-outline: 规划中
+    [代码仓库](https://github.com/DeepLinkNext/DLTrain) · [训练示例](https://github.com/DeepLinkNext/DLTrain/blob/main/examples/README.md)
 
-- :material-chart-bell-curve:{ .lg .middle } __NexRL__
-
-    ---
-
-    分布式强化学习框架。大规模并行 rollout、在线/离线混合训练、面向科学任务的奖励建模。与 Pulsing 深度集成。
-
-    :material-clock-outline: 规划中
-
-- :material-battery-charging:{ .lg .middle } __Energon__
+- :material-chart-bell-curve:{ .lg .middle } __DLRL · 强化学习__
 
     ---
 
-    高性能 LLM 推理框架。国产异构芯片后端、混合精度推理、Continuous Batching。命名源自变形金刚中驱动一切的 Energon 能量源。
+    复现数学与代码任务的文本强化学习实验。Hopper 实验记录列出了模型版本、评测协议和结果，仓库另提供昇腾与海光的启动说明。
 
-    :material-clock-outline: 规划中
+    [代码仓库](https://github.com/DeepLinkNext/DLRL) · [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md)
 
-- :material-server:{ .lg .middle } __Teletraan__
+- :material-server-network:{ .lg .middle } __DLEnv · 后训练环境__
 
     ---
 
-    LLM 推理服务平台。OpenAI 兼容 API 网关、多模型路由、自动扩缩容。命名源自 Autobots 的中央超级计算机。
+    通过 Bridge 接入训练框架，通过 Hub 注册环境组件。底层 UENV 负责调度任务、执行评测并记录工具调用、评分和轨迹。
 
-    :material-clock-outline: 规划中
+    [代码仓库](https://github.com/DeepLinkNext/DLEnv) · [部署指南](https://github.com/DeepLinkNext/DLEnv/blob/main/deploy/README.md)
+
+- :material-api:{ .lg .middle } __DeepLinkEngine · 推理服务__
+
+    ---
+
+    在昇腾上安装引擎并启动兼容 OpenAI API 的服务，使用仓库的聊天示例验证请求。安装前按发行说明核对硬件、CANN 和模型版本。
+
+    [代码仓库](https://github.com/DeepLinkNext/DeepLinkEngine) · [安装与服务配置](https://github.com/DeepLinkNext/DeepLinkEngine/blob/main/engine/README.md)
 
 </div>
 
-## 智能体运行时
+## 生态项目与技术规划
+
+下列条目按技术方向整理。外部项目链接指向各自的维护站点，规划条目的进展见[路线图](../overview/roadmap.md)。
+
+### 智能体运行时
 
 <div class="grid cards" markdown>
 
@@ -82,7 +84,7 @@ DeepLink Next 由多个独立的开源子项目构成，按能力边界分为 **
 
 </div>
 
-## 超智融合计算
+### 超智融合计算
 
 <div class="grid cards" markdown>
 
@@ -120,7 +122,7 @@ DeepLink Next 由多个独立的开源子项目构成，按能力边界分为 **
 
 </div>
 
-## 下一代算力架构
+### 下一代算力架构
 
 <div class="grid cards" markdown>
 
