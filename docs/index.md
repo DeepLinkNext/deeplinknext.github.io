@@ -32,7 +32,7 @@ DeepLink Next 面向 AI for Science 开发异构算力软件。你可以从这�
 | [DLTrain](https://github.com/DeepLinkNext/DLTrain) · 分布式训练 | [训练示例](https://github.com/DeepLinkNext/DLTrain/blob/main/examples/README.md) |
 | [DLRL](https://github.com/DeepLinkNext/DLRL) · 强化学习 | [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md) |
 | [DLEnv](https://github.com/DeepLinkNext/DLEnv) · 后训练环境 | [部署指南](https://github.com/DeepLinkNext/DLEnv/blob/main/deploy/README.md) |
-| [DeepLinkEngine](https://github.com/DeepLinkNext/DeepLinkEngine) · 推理服务 | [安装与服务配置](https://github.com/DeepLinkNext/DeepLinkEngine/blob/main/engine/README.md) |
+| [DLEngine](https://github.com/DeepLinkNext/DLEngine) · 推理服务 | [安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md) |
 
 ## 架构与演进方向
 

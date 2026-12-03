@@ -14,7 +14,7 @@ DeepLink Next 是围绕国产异构算力、AI4S 和 Agent Runtime 建设的开�
 
     面向模型训练、后训练、推理框架与推理服务化，沉淀从预训练到在线服务的基础软件栈。
 
-    [DLTrain](https://github.com/DeepLinkNext/DLTrain)（分布式训练）、[DLRL](https://github.com/DeepLinkNext/DLRL)（强化学习）、[DLEnv](https://github.com/DeepLinkNext/DLEnv)（后训练环境）、[DeepLinkEngine](https://github.com/DeepLinkNext/DeepLinkEngine)（推理服务）
+    [DLTrain](https://github.com/DeepLinkNext/DLTrain)（分布式训练）、[DLRL](https://github.com/DeepLinkNext/DLRL)（强化学习）、[DLEnv](https://github.com/DeepLinkNext/DLEnv)（后训练环境）、[DLEngine](https://github.com/DeepLinkNext/DLEngine)（推理服务）
 
 - :material-robot-outline:{ .lg .middle } __智能体运行时__
 

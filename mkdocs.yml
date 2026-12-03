@@ -140,7 +140,7 @@ nav:
           - 分布式训练 DLTrain: https://github.com/DeepLinkNext/DLTrain
           - 强化学习 DLRL: https://github.com/DeepLinkNext/DLRL
           - 后训练环境 DLEnv: https://github.com/DeepLinkNext/DLEnv
-          - 推理服务 DeepLinkEngine: https://github.com/DeepLinkNext/DeepLinkEngine
+          - 推理服务 DLEngine: https://github.com/DeepLinkNext/DLEngine
       - 智能体运行时:
           - Pulsing: subprojects/pulsing.md
           - Persisting: subprojects/persisting.md

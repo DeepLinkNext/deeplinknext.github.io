@@ -32,13 +32,13 @@ icon: material/package-variant-closed
 
     [代码仓库](https://github.com/DeepLinkNext/DLEnv) · [部署指南](https://github.com/DeepLinkNext/DLEnv/blob/main/deploy/README.md)
 
-- :material-api:{ .lg .middle } __DeepLinkEngine · 推理服务__
+- :material-api:{ .lg .middle } __DLEngine · 推理服务__
 
     ---
 
     在昇腾上安装引擎并启动兼容 OpenAI API 的服务，使用仓库的聊天示例验证请求。安装前按发行说明核对硬件、CANN 和模型版本。
 
-    [代码仓库](https://github.com/DeepLinkNext/DeepLinkEngine) · [安装与服务配置](https://github.com/DeepLinkNext/DeepLinkEngine/blob/main/engine/README.md)
+    [代码仓库](https://github.com/DeepLinkNext/DLEngine) · [安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md)
 
 </div>
 

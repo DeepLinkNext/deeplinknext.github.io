@@ -1,6 +1,6 @@
 # DeepLink Next 官网
 
-本仓库维护 [DeepLink Next 官网](https://deeplinknext.github.io/) 的文档、导航与页面样式。组织公开的工程项目包括 [DLTrain](https://github.com/DeepLinkNext/DLTrain)（分布式训练）、[DLRL](https://github.com/DeepLinkNext/DLRL)（强化学习）、[DLEnv](https://github.com/DeepLinkNext/DLEnv)（后训练环境）、[DeepLinkEngine](https://github.com/DeepLinkNext/DeepLinkEngine)（推理服务）。
+本仓库维护 [DeepLink Next 官网](https://deeplinknext.github.io/) 的文档、导航与页面样式。组织公开的工程项目包括 [DLTrain](https://github.com/DeepLinkNext/DLTrain)（分布式训练）、[DLRL](https://github.com/DeepLinkNext/DLRL)（强化学习）、[DLEnv](https://github.com/DeepLinkNext/DLEnv)（后训练环境）、[DLEngine](https://github.com/DeepLinkNext/DLEngine)（推理服务）。
 
 ## 本地预览
 
