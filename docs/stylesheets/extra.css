@@ -660,30 +660,45 @@ form[data-md-component="palette"].md-header__option {
     white-space: nowrap;
 }
 
-:is(.md-nav__link, .dl-tabs-dropdown__item)[href="https://github.com/DeepLinkNext/Pulsing"] {
+[href="https://github.com/DeepLinkNext/DLTrain"] {
+    --project-icon: url("../assets/flash.svg");
+}
+
+[href="https://github.com/DeepLinkNext/DLRL"] {
+    --project-icon: url("../assets/chart-bell-curve.svg");
+}
+
+[href="https://github.com/DeepLinkNext/DLEnv"] {
+    --project-icon: url("../assets/server-network.svg");
+}
+
+[href="https://github.com/DeepLinkNext/DLEngine"] {
+    --project-icon: url("../assets/api.svg");
+}
+
+[href="https://github.com/DeepLinkNext/Pulsing"] {
     --project-icon: url("../assets/lan-connect.svg");
 }
 
-:is(.md-nav__link, .dl-tabs-dropdown__item)[href="https://github.com/DeepLinkNext/pVisor"] {
+[href="https://github.com/DeepLinkNext/pVisor"] {
     --project-icon: url("../assets/shield-outline.svg");
 }
 
-:is(.md-nav__link, .dl-tabs-dropdown__item):is(
-    [href="https://github.com/DeepLinkNext/Pulsing"],
-    [href="https://github.com/DeepLinkNext/pVisor"]
-)::before {
+.md-nav__link[href^="https://github.com/DeepLinkNext/"],
+.dl-tabs-dropdown__item {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+}
+
+.md-nav__link[href^="https://github.com/DeepLinkNext/"]::before,
+.dl-tabs-dropdown__item::before {
     content: "";
-    display: inline-block;
     width: 1em;
     height: 1em;
     flex: none;
-    vertical-align: -0.12em;
     background-color: currentColor;
     mask: var(--project-icon) center / contain no-repeat;
-}
-
-.dl-tabs-dropdown__item::before {
-    margin-inline-end: 0.4em;
 }
 
 .dl-tabs-dropdown__item:hover,
