@@ -1,17 +1,17 @@
 # ============================================================================
-# Deeplink Next - 面向下一代算力系统
+# DeepLink Next - 面向下一代算力系统
 # ============================================================================
 
-site_name: Deeplink Next
+site_name: DeepLink Next
 site_description: >-
-  Deeplink 面向下一代算力系统的开源演进 — 为 AI 原生、异构计算与分布式协同而设计的算力基础设施
-site_author: Deeplink Community
-site_url: https://deeplink-next.zensical.org/
+  面向 AI for Science 的开放算力基座，提供分布式训练、强化学习、后训练环境和推理服务的项目与文档。
+site_author: DeepLink Next
+site_url: https://deeplinknext.github.io/
 
-copyright: Copyright &copy; 2026 Deeplink Community
+copyright: Copyright &copy; 2026 DeepLink Next
 
-repo_name: deeplink-org/deeplink-next
-repo_url: https://github.com/deeplink-org/deeplink-next
+repo_name: DeepLinkNext/deeplinknext.github.io
+repo_url: https://github.com/DeepLinkNext/deeplinknext.github.io
 
 extra_css:
   - stylesheets/extra.css
@@ -69,7 +69,7 @@ extra:
     default: default
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/deeplink-org
+      link: https://github.com/DeepLinkNext
       name: GitHub
 
 plugins:
@@ -106,8 +106,8 @@ markdown_extensions:
   - pymdownx.magiclink:
       normalize_issue_symbols: true
       repo_url_shorthand: true
-      user: deeplink-org
-      repo: deeplink-next
+      user: DeepLinkNext
+      repo: deeplinknext.github.io
   - pymdownx.mark
   - pymdownx.smartsymbols
   - pymdownx.snippets
@@ -136,11 +136,13 @@ nav:
   - 项目与社区:
       - 子项目概览: subprojects/index.md
       - 项目收录: subprojects/incubation.md
-      - 训推框架:
-          - 预训练 AllSpark: subprojects/allspark.md
-          - 强化学习 NexRL: subprojects/nexrl.md
-          - 推理框架 Energon: subprojects/energon.md
-          - 推理服务 Teletraan: subprojects/teletraan.md
+      - 训练、后训练与推理:
+          - 分布式训练 DLTrain: https://github.com/DeepLinkNext/DLTrain
+          - 强化学习 DLRL: https://github.com/DeepLinkNext/DLRL
+          - 后训练环境 DLEnv: https://github.com/DeepLinkNext/DLEnv
+          - 推理服务 DeepLinkEngine: https://github.com/DeepLinkNext/DeepLinkEngine
+      - 快速开始: getting-started/index.md
+      - 安装指南: getting-started/installation.md
       - 智能体运行时:
           - Pulsing: subprojects/pulsing.md
           - Persisting: subprojects/persisting.md

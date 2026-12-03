@@ -11,19 +11,30 @@ hide:
 
 <div class="landing-hero__lede" markdown>
 
-AI for Science 正在成为科学发现的新范式。DeepLink Next 以 `DeepLink.Across` 连接跨域算力，以 `DeepLink.Fabric` 构建下一代互联底座，并以 Agent Runtime 承接训推任务的调度、观测与管控。
+DeepLink Next 面向 AI for Science 开发异构算力软件。你可以从这里验证一次模型参数更新、复现强化学习实验、采集环境轨迹，或部署推理服务。
 
 </div>
 
 <div class="landing-hero__actions" markdown>
 
-[查看路线图](overview/roadmap.md){ .md-button .md-button--primary }
+[从项目开始](getting-started/index.md){ .md-button .md-button--primary }
 [探索架构设计](architecture/index.md){ .md-button }
 
 </div>
 
 </div>
 </section>
+
+## 开源项目
+
+| 项目 | 从这里开始 |
+| --- | --- |
+| [DLTrain](https://github.com/DeepLinkNext/DLTrain) · 分布式训练 | [训练示例](https://github.com/DeepLinkNext/DLTrain/blob/main/examples/README.md) |
+| [DLRL](https://github.com/DeepLinkNext/DLRL) · 强化学习 | [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md) |
+| [DLEnv](https://github.com/DeepLinkNext/DLEnv) · 后训练环境 | [部署指南](https://github.com/DeepLinkNext/DLEnv/blob/main/deploy/README.md) |
+| [DeepLinkEngine](https://github.com/DeepLinkNext/DeepLinkEngine) · 推理服务 | [安装与服务配置](https://github.com/DeepLinkNext/DeepLinkEngine/blob/main/engine/README.md) |
+
+## 架构与演进方向
 
 ![DeepLink Next 整体架构示意图](assets/deeplink_architecture-transparent.svg)
 

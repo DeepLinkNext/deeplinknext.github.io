@@ -4,20 +4,13 @@ icon: material/play-outline
 
 # 快速开始
 
-DeepLink Next 仍在按模块开放。当前页面只说明参与路径，不提供未经确认的安装命令。
+按你想验证的结果选择项目。
 
-## 前置条件
+| 目标 | 第一步 | 查看结果 |
+| --- | --- | --- |
+| 验证一次参数更新 | 按 [DLTrain 示例](https://github.com/DeepLinkNext/DLTrain/blob/main/examples/README.md) 准备权重并启动训练 | 在运行目录查看逐步指标与更新检查记录 |
+| 复现强化学习实验 | 从 [DLRL 实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md) 选择模型和评测协议 | 对照同一协议下的运行结果 |
+| 采集环境轨迹 | 按 [DLEnv 快速开始](https://github.com/DeepLinkNext/DLEnv#快速开始) 配置任务并运行 | 查看模型回答、工具调用和评分 |
+| 验证推理服务 | 按 [DeepLinkEngine 安装说明](https://github.com/DeepLinkNext/DeepLinkEngine) 启动服务并运行聊天示例 | 检查接口返回的模型回答 |
 
-- 了解 DeepLink Next 的四个模块：训推框架、智能体运行时、超智融合计算、下一代算力架构
-- 明确希望参与的项目方向
-- 准备可公开讨论的问题、场景或代码贡献
-
-## 参与方式
-
-- 浏览子项目页面，选择关注的模块
-- 通过 GitHub Issue 或 PR 参与讨论
-- 对仍在规划中的项目，可先提交场景需求或设计建议
-
-## 当前状态
-
-DeepLink Next 的站点优先用于介绍方向、项目边界和社区入口。具体安装、部署和运行文档将随各子项目成熟后补充。
+[环境与安装入口](installation.md) · [项目概览](../subprojects/index.md)
