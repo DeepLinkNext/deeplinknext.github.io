@@ -270,6 +270,55 @@ body:has(.landing-hero) .grid.cards > ul > li > p strong {
     color: #fff;
 }
 
+/* 首页项目目录沿用页面背景，列数由正文的实际宽度决定。 */
+.md-typeset .landing-projects > ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1.25rem 2rem;
+    list-style: none;
+    margin: 0 0 2.75rem;
+    padding: 0;
+}
+
+.md-typeset .landing-projects > ul > li {
+    margin: 0;
+    padding: .75rem 0 0;
+    border-top: 1px solid rgba(219, 233, 255, .22);
+}
+
+.md-typeset .landing-projects li > p {
+    margin: .35rem 0 0;
+}
+
+.md-typeset .landing-projects li > p:first-child {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.landing-projects .twemoji {
+    color: #b9cce4;
+}
+
+body:has(.landing-hero) article .landing-projects li > p:nth-child(2) {
+    color: #c2cfe0;
+}
+
+.md-typeset .landing-projects li > p:last-child {
+    margin-top: .55rem;
+    font-size: .75rem;
+}
+
+.landing-projects a {
+    text-underline-offset: .18em;
+}
+
+.landing-projects strong a:not(:hover):not(:focus-visible) {
+    text-decoration: none;
+}
+
 /* Hero：全宽开放；内容区用 flex 统一垂直节奏，弱化「头紧脚松」 */
 .landing-hero {
     align-items: center;
