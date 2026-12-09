@@ -44,13 +44,19 @@ DeepLink Next 是围绕国产异构算力、AI4S 和 Agent Runtime 建设的开�
 
     在 GitHub 上提交 Issue、PR、文档修订和示例。适合已有明确问题或实现方案的贡献者。
 
+    [查看贡献指南](contributing.md)
+
 - :material-plus-circle-outline:{ .lg .middle } __申请项目收录__
 
     将与 AI4S 基础设施相关的开源项目纳入 DeepLink Next 生态，获得站点展示、技术讨论和社区资源支持。
 
+    [查看收录条件与申请方式](../subprojects/incubation.md)
+
 - :material-file-document-edit-outline:{ .lg .middle } __参与 RFC 与路线图__
 
     围绕接口规范、系统边界、项目集成和版本路线提交设计提案，推动跨项目协同。
+
+    [查看 RFC 流程](contributing.md#rfc) · [查看路线图](../overview/roadmap.md)
 
 </div>
 

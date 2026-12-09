@@ -113,8 +113,8 @@ DeepLink Next 面向 AI for Science 开发异构算力软件。你可以从这�
 
 - :material-handshake-outline:{ .lg .middle } __参与生态__
 
-    合作层级、署名成果、项目收录。无论你代表企业、高校还是个人。
+    提交代码、改进文档，或代表高校和企业参与联合研究。
 
-    [:material-arrow-right: 找到你的角色](about/index.md)
+    [开发者贡献指南](community/contributing.md) · [机构合作方式](about/index.md)
 
 </div>

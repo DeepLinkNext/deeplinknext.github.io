@@ -4,15 +4,21 @@ icon: material/play-outline
 
 # 快速开始
 
-按你想验证的结果选择项目。
+## 师生在线试用
 
-| 目标 | 第一步 | 查看结果 |
+[进入 DLEngine 师生工作站](https://ws.sage.org.ai/)，使用工作站提供的推理服务。自行部署引擎的入口见下表。
+
+## 在自己的环境运行
+
+按手头的环境选择示例。运行前可在[安装指南](installation.md)核对依赖和硬件要求。
+
+| 项目与环境 | 运行示例 | 预期结果与反馈 |
 | --- | --- | --- |
-| 验证一次参数更新 | 按 [DLTrain 示例](https://github.com/DeepLinkNext/DLTrain/blob/main/examples/README.md) 准备权重并启动训练 | 在运行目录查看逐步指标与更新检查记录 |
-| 复现强化学习实验 | 从 [DLRL 实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md) 选择模型和评测协议 | 对照同一协议下的运行结果 |
-| 采集环境轨迹 | 按 [DLEnv 快速开始](https://github.com/DeepLinkNext/DLEnv#快速开始) 配置任务并运行 | 查看模型回答、工具调用和评分 |
-| 验证推理服务 | 按 [DLEngine 安装说明](https://github.com/DeepLinkNext/DLEngine) 启动服务并运行聊天示例 | 检查接口返回的模型回答 |
-| 分布式 Actor 运行时 | [Pulsing · Actor 示例](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md) | 用 Python 创建计数器 Actor，调用方法并读取返回值。 |
-| Agent 容器运行时 | [pVisor · 暂存修改示例](https://github.com/DeepLinkNext/pVisor/blob/main/README.zh-CN.md) | 暂存 Agent 对工作目录的修改，查看差异并选择要保留的文件。 |
+| **Pulsing** · Python | [创建计数器 Actor 并调用方法](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md) | 读到更新后的计数值。[反馈 Pulsing 问题](https://github.com/DeepLinkNext/Pulsing/issues) |
+| **pVisor** · Python，需满足运行时的平台要求 | [暂存工作目录的修改](https://github.com/DeepLinkNext/pVisor/blob/main/README.zh-CN.md) | 可查看文件差异，选择要保留的修改。[反馈 pVisor 问题](https://github.com/DeepLinkNext/pVisor/issues) |
+| **DLTrain** · 昇腾 Linux ARM64、CANN、Intern-S2-Preview 35B 权重 | [启动示例训练](https://github.com/DeepLinkNext/DLTrain/blob/main/examples/README.md) | 在运行目录核对逐步指标和参数更新记录。[反馈 DLTrain 问题](https://github.com/DeepLinkNext/DLTrain/issues) |
+| **DLRL** · 按加速器与模型选择实验 | [复现数学或代码任务](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md) | 可与相同评测协议的运行记录对照。[反馈 DLRL 问题](https://github.com/DeepLinkNext/DLRL/issues) |
+| **DLEnv** · 已配置环境执行服务 | [配置任务并运行](https://github.com/DeepLinkNext/DLEnv#快速开始) | 可查看回答、工具调用和评分。[反馈 DLEnv 问题](https://github.com/DeepLinkNext/DLEnv/issues) |
+| **DLEngine** · 昇腾、匹配的 CANN 与模型权重 | [启动推理服务并运行聊天示例](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md) | 接口返回模型回答。[反馈 DLEngine 问题](https://github.com/DeepLinkNext/DLEngine/issues) |
 
-[环境与安装入口](installation.md) · [项目概览](../subprojects/index.md)
+反馈时请附上项目版本、运行环境、实际输出和预期结果。若问题来自本站说明，可[反馈文档问题](https://github.com/DeepLinkNext/deeplinknext.github.io/issues/new)。
