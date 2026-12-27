@@ -39,7 +39,7 @@ DeepLink Next 面向 AI for Science 开发异构算力软件。你可以从这�
 
     强化学习
 
-    [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md)
+    [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/docs/experiments/RUNS.md)
 
 - :material-server-network: **[DLEnv](https://github.com/DeepLinkNext/DLEnv)**
 

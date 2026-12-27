@@ -59,9 +59,6 @@ theme:
     accent: orange
 
 extra:
-  analytics:
-    provider: google
-    property: G-XXXXXXXXXX
   status:
     new: Recently added
     deprecated: Deprecated
