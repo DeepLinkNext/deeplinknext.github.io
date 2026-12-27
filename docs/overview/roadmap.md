@@ -13,7 +13,7 @@ icon: material/map-outline
 - [x] 任务智能切片核心开源
 - [x] 长距通信库开源（拥塞控制算法）
 - [ ] 异构混训框架统一算子接口发布
-- [ ] 社区建设启动
+- [x] [社区参与入口](../community/index.md)已开放
 
 ### Q3 — DeepLink.Across 原型
 

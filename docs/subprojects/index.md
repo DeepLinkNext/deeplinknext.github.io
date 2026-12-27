@@ -22,7 +22,7 @@ icon: material/package-variant-closed
 
     复现数学与代码任务的文本强化学习实验。Hopper 实验记录列出了模型版本、评测协议和结果，仓库另提供昇腾与海光的启动说明。
 
-    [代码仓库](https://github.com/DeepLinkNext/DLRL) · [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/RUNS.md)
+    [代码仓库](https://github.com/DeepLinkNext/DLRL) · [实验记录](https://github.com/DeepLinkNext/DLRL/blob/main/docs/experiments/RUNS.md)
 
 - :material-server-network:{ .lg .middle } __DLEnv · 后训练环境__
 

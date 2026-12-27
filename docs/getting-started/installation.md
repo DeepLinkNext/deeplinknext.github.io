@@ -7,15 +7,15 @@ icon: material/download-outline
 按目标硬件和任务选择安装文档。
 
 - **DLTrain** 需要已有驱动和 CANN 的 Linux ARM64 开发机。先核对[环境说明](https://github.com/DeepLinkNext/DLTrain/blob/main/tools/README.md)，再按仓库说明运行安装脚本。
-- **DLRL** 按加速器选择启动流程，参见[昇腾 910B2 / 910C](https://github.com/DeepLinkNext/DLRL/blob/main/ascend/README.md) 或[海光 BW1000](https://github.com/DeepLinkNext/DLRL/blob/main/BW1000.md)。
+- **DLRL** 按加速器选择启动流程，参见[昇腾 910B2 / 910C](https://github.com/DeepLinkNext/DLRL/blob/main/ascend/README.md) 或[海光 BW1000](https://github.com/DeepLinkNext/DLRL/blob/main/docs/platforms/BW1000.md)。
 - **DLEnv** 的[部署指南](https://github.com/DeepLinkNext/DLEnv/blob/main/deploy/README.md)说明如何配置环境执行服务。
-- **DLEngine** 按[安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md)准备运行环境、模型权重与物理卡号。
+- **DLEngine** 按[安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md)准备 CPython 3.12 和 CANN 9.1.0。安装无需模型权重或评测数据。启动服务前再核对驱动、ATB、模型权重与物理卡号。
 - **Pulsing** 的 Python 安装包为 `pulsing`。环境要求与首次运行步骤见[中文指南](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md)。
 - **pVisor** 的 Python 安装包为 `pvisor-sandbox`。环境要求与首次运行步骤见[中文指南](https://github.com/DeepLinkNext/pVisor/blob/main/README.zh-CN.md)。
 
 ## DLEngine R11
 
-复现已有结果时，先核对 [R11 发行说明](https://github.com/DeepLinkNext/DLEngine/blob/08e61dad6705bb8e19aa8e6d0af7524ab9be3d62/engine/versions/2026.11.26.11.md)中的硬件和模型。进入 DLEngine 仓库，在新的输出目录固定安装版本。
+复现已有结果时，先核对 [R11 发行说明](https://github.com/DeepLinkNext/DLEngine/blob/d38f29070dcfb0d9733f60c469fd731a85ccb0e3/engine/versions/2026.11.26.11.md)中的硬件和模型。进入 DLEngine 仓库，在新的输出目录固定安装版本。
 
 ```bash
 python deeplink.py install --engine-version 2026.11.26.11 --out ./dlengine-r11
@@ -42,7 +42,7 @@ python -IB tools/r11_1.py c24 r11-c24-screen-v1.json
 python -IB tools/r11_1.py mmlu "$RUN" "$MMLU_INPUTS"
 ```
 
-[复核指南](https://github.com/DeepLinkNext/DLEngine/blob/08e61dad6705bb8e19aa8e6d0af7524ab9be3d62/benchmark/unified-commands.md#复核-mmlu-pro-最终选项)说明如何区分推理中途的选项、最终选项、截断和未解析。该工具只读取记录，保留原评分与模型服务配置。
+[复核指南](https://github.com/DeepLinkNext/DLEngine/blob/d38f29070dcfb0d9733f60c469fd731a85ccb0e3/tools/R11.1.md)说明如何区分推理中途的选项、最终选项、截断和未解析。该工具只读取记录，保留原评分与模型服务配置。
 
 ### 如何读实测结果
 
