@@ -12,3 +12,28 @@ icon: material/download-outline
 - **DLEngine** 按[安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md)准备运行环境、模型权重与物理卡号。
 - **Pulsing** 的 Python 安装包为 `pulsing`。环境要求与首次运行步骤见[中文指南](https://github.com/DeepLinkNext/Pulsing/blob/main/README.zh.md)。
 - **pVisor** 的 Python 安装包为 `pvisor-sandbox`。环境要求与首次运行步骤见[中文指南](https://github.com/DeepLinkNext/pVisor/blob/main/README.zh-CN.md)。
+
+## DLEngine R11
+
+复现已有结果时，先核对 [R11 发行说明](https://github.com/DeepLinkNext/DLEngine/blob/08e61dad6705bb8e19aa8e6d0af7524ab9be3d62/engine/versions/2026.11.26.11.md)中的硬件和模型。进入 DLEngine 仓库，在新的输出目录固定安装版本。
+
+```bash
+python deeplink.py install --engine-version 2026.11.26.11 --out ./dlengine-r11
+```
+
+安装后检查输出目录中的 `engine-selection.json`。标准配置为双卡 Qwen3.5-35B-A3B BF16 TP2。9B 和 Intern-S2 需要各自核验过的运行时。
+
+### 离线复核最终答案
+
+使用包含[离线复核工具](https://github.com/DeepLinkNext/DLEngine/pull/162)的社区仓库，完成 MMLU-Pro 的 200 题长回答实验后，可在本地核对最终答案。将 `RUN` 指向这次单组实验输出目录，`MMLU_INPUTS` 指向冻结数据包的 `mmlu/inputs` 目录。
+
+```bash
+python -B benchmark/scripts/audit_mmlu_final.py "$RUN" "$MMLU_INPUTS"
+```
+
+[复核指南](https://github.com/DeepLinkNext/DLEngine/blob/08e61dad6705bb8e19aa8e6d0af7524ab9be3d62/benchmark/unified-commands.md#复核-mmlu-pro-最终选项)说明如何区分推理中途的选项、最终选项、截断和未解析。该工具只读取记录，保留原评分与模型服务配置。
+
+### 如何读实测结果
+
+- [35B 正式验收](https://github.com/vLLM-HUST/llm-workloads-and-benchmarks/blob/c78d19ee59ee907d737c40674d58b3977c72997d/reports/r11-35b-steady-mixed-1536-full-20261126/README.md)对应双卡默认配置，结论仅适用于报告中的模型和工况。
+- [9B 单实例开发复测](https://github.com/vLLM-HUST/llm-workloads-and-benchmarks/blob/7b5f8359ce10b1584b60cac53b61d9bce9314ddd/reports/r11-isolated-1226/joint.md)比较原版、RIDE 流式额度调整、GDN 窄图分块和联动。三轮联动都增加了截断，未启用该策略。双副本限流层的联动收益仍待验证。
