@@ -4,6 +4,7 @@ import importlib.util
 import json
 import unittest
 from pathlib import Path
+from urllib.parse import urlencode
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "check_external_links.py"
 spec = importlib.util.spec_from_file_location("external", SCRIPT)
@@ -20,6 +21,38 @@ def reply(response):
 
 
 class TestExternalLinks(unittest.TestCase):
+    def test_authentication_gate_must_match_the_intended_destination(self):
+        for source in audit.ISSUE_FORMS:
+
+            def github(url, method, form=source):
+                if url == form:
+                    return (
+                        302,
+                        "https://github.com/login?" + urlencode({"return_to": form}),
+                        "",
+                        b"",
+                    )
+                return OK
+
+            self.assertEqual(audit.probe(source, github)[0], "ok")
+            for page in (
+                "https://github.com/login",
+                "https://example.org/login",
+                "https://github.com/login?return_to=/other",
+            ):
+                self.assertEqual(
+                    audit.login_entry(source, page, "text/html", b"")[0], "broken"
+                )
+        for url in audit.CODER_LOGINS:
+            self.assertEqual(
+                audit.probe(
+                    url, reply((200, None, "text/html", b"<title>Coder</title>"))
+                )[0],
+                "ok",
+            )
+            self.assertEqual(audit.probe(url, reply(OK))[0], "broken")
+        self.assertEqual(audit.probe(PAGE + "/login", reply(OK))[0], "restricted")
+
     def test_retries_and_get_fallback(self):
         methods = []
         responses = iter([(405, None, "", b""), MISSING, OK])
