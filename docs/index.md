@@ -49,7 +49,7 @@ DeepLink Next 面向 AI for Science 开发异构算力软件。你可以从这�
 
 - :material-api: **[DLEngine](https://github.com/DeepLinkNext/DLEngine)**
 
-    推理服务 · [R11 部署与实测复核](getting-started/installation.md#dlengine-r11)
+    推理服务 · [R11 部署与 R11.1 复核工具](getting-started/installation.md#dlengine-r11)
 
     [进入师生工作站](https://ws.sage.org.ai/) · [安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md)
 
