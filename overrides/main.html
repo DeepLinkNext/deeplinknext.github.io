@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {{ super() }}
+  {# Load before Zensical's gallery code, including on instant navigation. #}
+  <link rel="stylesheet" href="{{ 'assets/vendor/glightbox-3.3.1/glightbox.min.css' | url }}">
+  <script src="{{ 'assets/vendor/glightbox-3.3.1/glightbox.min.js' | url }}"></script>
+{% endblock %}
