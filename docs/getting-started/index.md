@@ -6,7 +6,7 @@ icon: material/play-outline
 
 ## 师生在线试用
 
-[进入 DLEngine 师生工作站](https://ws.sage.org.ai/)，使用工作站提供的推理服务。自行部署时可先查看 [R11 版本锁定与实测复核](installation.md#dlengine-r11)。
+[进入 DLEngine 师生工作站](https://ws.sage.org.ai/)，使用工作站提供的推理服务。自行部署时可先查看 [R11 部署与 R11.1 复核工具](installation.md#dlengine-r11)。
 
 ## 在自己的环境运行
 

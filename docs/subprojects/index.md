@@ -38,7 +38,7 @@ icon: material/package-variant-closed
 
     推理引擎已通过 vLLM-HUST 工作站向教师和学生开放。[进入师生工作站](https://ws.sage.org.ai/)。
 
-    如需自行部署，可在昇腾上安装引擎并启动兼容 OpenAI API 的服务，使用仓库的聊天示例验证请求。[R11 部署与实测复核](../getting-started/installation.md#dlengine-r11)介绍如何固定运行版本、检查最终答案和截断，并分别查看 35B 验收与 9B 开发复测。
+    如需自行部署，可在昇腾上安装引擎并启动兼容 OpenAI API 的服务，使用仓库的聊天示例验证请求。[R11 部署与 R11.1 复核工具](../getting-started/installation.md#dlengine-r11)介绍如何固定运行版本、检查最终答案和截断，并分别查看 35B 验收与 9B 开发复测。
 
     [代码仓库](https://github.com/DeepLinkNext/DLEngine) · [安装与服务配置](https://github.com/DeepLinkNext/DLEngine/blob/main/engine/README.md)
 
